@@ -1,0 +1,978 @@
+/* Template Styles - All resume templates */
+
+/* ========== BASE TEMPLATE STYLES ========== */
+.template {
+    width: 210mm;
+    min-height: 297mm;
+    padding: 10mm 15mm;
+    background: white;
+    color: #000;
+    font-size: 11pt;
+    line-height: 1.4;
+    box-sizing: border-box;
+}
+
+.template h1 {
+    margin: 0;
+    color: #000;
+}
+
+.template h2 {
+    margin: 0 0 12px 0;
+    color: #000;
+}
+
+.template h3 {
+    margin: 0 0 8px 0;
+    color: #000;
+}
+
+.template p {
+    margin: 0 0 8px 0;
+    color: #333;
+}
+
+.template a {
+    color: #000;
+    text-decoration: none;
+}
+
+.template a:hover {
+    text-decoration: underline;
+}
+
+.template .section {
+    margin-bottom: 16px;
+}
+
+.template .entry {
+    margin-bottom: 12px;
+}
+
+.template .entry-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.template .entry-header strong {
+    flex: 1;
+}
+
+.template .entry-header span {
+    flex-shrink: 0;
+    margin-left: 16px;
+    font-weight: 600;
+}
+
+/* ========== PROFESSIONAL CLASSIC ========== */
+.professional-classic {
+    font-family: 'Times New Roman', Georgia, serif;
+}
+
+.professional-classic .header-classic {
+    text-align: center;
+    padding-bottom: 16px;
+    border-bottom: 2px solid #000;
+    margin-bottom: 16px;
+}
+
+.professional-classic .header-classic h1 {
+    font-size: 28pt;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+.professional-classic .contact-line {
+    font-size: 10pt;
+    color: #444;
+    margin-bottom: 4px;
+}
+
+.professional-classic .links-line {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    font-size: 9pt;
+}
+
+.professional-classic .links-line a {
+    display: flex;
+    align-items: center;
+}
+
+.professional-classic .section-title-classic {
+    font-size: 12pt;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-bottom: 1px solid #000;
+    padding-bottom: 4px;
+    margin-bottom: 12px;
+}
+
+.professional-classic .entry-sub {
+    display: flex;
+    justify-content: space-between;
+    font-size: 10pt;
+    color: #555;
+}
+
+.professional-classic .entry-company {
+    font-size: 10pt;
+    margin-bottom: 4px;
+}
+
+.professional-classic .entry-desc {
+    font-size: 10pt;
+    color: #333;
+}
+
+.professional-classic .tech-badge {
+    font-size: 9pt;
+    font-style: italic;
+    font-weight: normal;
+}
+
+.professional-classic .cert-line {
+    font-size: 10pt;
+    margin-bottom: 4px;
+}
+
+/* ========== PROFESSIONAL CORPORATE ========== */
+.professional-corporate {
+    font-family: 'Inter', Arial, sans-serif;
+    padding: 0;
+}
+
+.professional-corporate .header-corporate {
+    background: #f5f5f5;
+    color: #000;
+    padding: 24px 20px;
+    border-bottom: 2px solid #000;
+}
+
+.professional-corporate .header-corporate h1 {
+    font-size: 24pt;
+    color: #000;
+    margin-bottom: 4px;
+}
+
+.professional-corporate .tagline {
+    font-size: 11pt;
+    opacity: 0.8;
+    margin-bottom: 12px;
+}
+
+.professional-corporate .contact-row {
+    display: flex;
+    gap: 20px;
+    font-size: 9pt;
+    opacity: 0.9;
+}
+
+.professional-corporate .content-corporate {
+    display: grid;
+    grid-template-columns: 180px 1fr;
+    min-height: calc(297mm - 100px);
+}
+
+.professional-corporate .sidebar {
+    background: #f5f5f5;
+    padding: 20px;
+    border-right: 1px solid #ddd;
+}
+
+.professional-corporate .sidebar section {
+    margin-bottom: 20px;
+}
+
+.professional-corporate .sidebar h3 {
+    font-size: 10pt;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+    padding-bottom: 4px;
+    border-bottom: 2px solid #000;
+}
+
+.professional-corporate .skill-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.professional-corporate .skill-item {
+    font-size: 8pt;
+    background: white;
+    padding: 4px 8px;
+    border-radius: 4px;
+    border: 1px solid #ddd;
+}
+
+.professional-corporate .sidebar-link {
+    display: flex;
+    align-items: center;
+    font-size: 9pt;
+    margin-bottom: 6px;
+    color: #000;
+}
+
+.professional-corporate .cert-item {
+    font-size: 9pt;
+    margin-bottom: 8px;
+}
+
+.professional-corporate .cert-item strong {
+    display: block;
+}
+
+.professional-corporate .cert-item span {
+    font-size: 8pt;
+    color: #666;
+}
+
+.professional-corporate .main-content {
+    padding: 20px;
+}
+
+.professional-corporate .main-content section {
+    margin-bottom: 20px;
+}
+
+.professional-corporate .main-content h3 {
+    font-size: 11pt;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+    padding-bottom: 4px;
+    border-bottom: 2px solid #000;
+}
+
+.professional-corporate .company {
+    font-weight: 500;
+    color: #666;
+    margin-bottom: 4px;
+}
+
+/* ========== PROFESSIONAL DEFAULT ========== */
+.professional-default {
+    font-family: 'Inter', Arial, sans-serif;
+}
+
+.professional-default .header-default {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.professional-default .header-default h1 {
+    font-size: 26pt;
+    margin-bottom: 8px;
+}
+
+.professional-default .contact {
+    font-size: 10pt;
+    color: #555;
+    margin-bottom: 8px;
+}
+
+.professional-default .links {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    font-size: 9pt;
+}
+
+.professional-default .section h2 {
+    font-size: 12pt;
+    text-transform: uppercase;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 4px;
+}
+
+.professional-default .company {
+    font-weight: 500;
+    color: #666;
+}
+
+/* ========== MODERN CONTEMPORARY ========== */
+.modern-contemporary {
+    font-family: 'Inter', sans-serif;
+}
+
+.modern-contemporary .header-modern {
+    padding-bottom: 20px;
+    border-bottom: 4px solid #000;
+    margin-bottom: 24px;
+}
+
+.modern-contemporary .header-modern h1 {
+    font-size: 36pt;
+    font-weight: 700;
+    letter-spacing: -1px;
+    margin-bottom: 8px;
+}
+
+.modern-contemporary .contact-modern {
+    font-size: 10pt;
+    color: #666;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+}
+
+.modern-contemporary .links-modern {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.modern-contemporary .link-chip {
+    display: flex;
+    align-items: center;
+    font-size: 9pt;
+    background: #f0f0f0;
+    padding: 6px 12px;
+    border-radius: 20px;
+}
+
+.modern-contemporary .section-modern {
+    margin-bottom: 24px;
+}
+
+.modern-contemporary .section-modern h2 {
+    font-size: 14pt;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.modern-contemporary .bar {
+    display: inline-block;
+    width: 32px;
+    height: 4px;
+    background: #000;
+}
+
+.modern-contemporary .entry-modern {
+    margin-bottom: 16px;
+}
+
+.modern-contemporary .entry-meta {
+    font-size: 9pt;
+    color: #666;
+}
+
+.modern-contemporary .skills-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.modern-contemporary .skill-chip {
+    font-size: 9pt;
+    background: #f0f0f0;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-weight: 500;
+}
+
+.modern-contemporary .entry-header-modern {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 4px;
+}
+
+.modern-contemporary .entry-header-modern span {
+    font-size: 9pt;
+    color: #666;
+}
+
+.modern-contemporary .company-modern {
+    font-size: 10pt;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 4px;
+}
+
+.modern-contemporary .tech-modern {
+    font-size: 9pt;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 4px;
+}
+
+.modern-contemporary .view-link {
+    font-size: 9pt;
+    font-weight: 700;
+}
+
+.modern-contemporary .cert-modern {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+}
+
+.modern-contemporary .cert-modern span {
+    font-size: 9pt;
+    color: #666;
+}
+
+/* ========== CREATIVE ARTISTIC ========== */
+.creative-artistic {
+    font-family: 'Inter', sans-serif;
+    padding: 0;
+}
+
+.creative-artistic .header-creative {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 24px;
+    background: #f5f5f5;
+    color: #000;
+    border-bottom: 3px solid #000;
+}
+
+.creative-artistic .name-creative h1 {
+    font-size: 28pt;
+    color: #000;
+    margin-bottom: 4px;
+}
+
+.creative-artistic .title-creative {
+    font-size: 11pt;
+    opacity: 0.9;
+}
+
+.creative-artistic .contact-creative {
+    text-align: right;
+    font-size: 9pt;
+    line-height: 1.8;
+}
+
+.creative-artistic .content-creative {
+    padding: 24px;
+}
+
+.creative-artistic .section-creative {
+    margin-bottom: 24px;
+}
+
+.creative-artistic .section-title-creative {
+    font-size: 12pt;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #000;
+    margin-bottom: 12px;
+    padding-bottom: 4px;
+    border-bottom: 2px solid #000;
+}
+
+.creative-artistic .skills-creative {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.creative-artistic .skill-creative {
+    font-size: 9pt;
+    background: #f5f5f5;
+    color: #000;
+    padding: 6px 12px;
+    border-radius: 20px;
+    border: 1px solid #ccc;
+}
+
+.creative-artistic .entry-creative {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 16px;
+    padding-left: 8px;
+}
+
+.creative-artistic .timeline-dot {
+    width: 10px;
+    height: 10px;
+    background: #000;
+    border-radius: 50%;
+    margin-top: 6px;
+    flex-shrink: 0;
+}
+
+.creative-artistic .entry-content h3 {
+    font-size: 12pt;
+    margin-bottom: 2px;
+}
+
+.creative-artistic .meta {
+    font-size: 9pt;
+    color: #888;
+    margin-bottom: 4px;
+}
+
+.creative-artistic .projects-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.creative-artistic .project-card {
+    background: #f9f9f9;
+    padding: 16px;
+    border-radius: 8px;
+    border: 1px solid #eee;
+}
+
+.creative-artistic .project-card h3 {
+    font-size: 11pt;
+    margin-bottom: 4px;
+}
+
+.creative-artistic .project-card .tech {
+    font-size: 8pt;
+    color: #666;
+    font-weight: 600;
+}
+
+.creative-artistic .project-card p {
+    font-size: 9pt;
+    margin-top: 8px;
+}
+
+.creative-artistic .footer-creative {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+}
+
+.creative-artistic .footer-creative a {
+    font-size: 9pt;
+    display: flex;
+    align-items: center;
+}
+
+/* ========== MINIMAL CLEAN ========== */
+.minimal-clean {
+    font-family: 'Inter', sans-serif;
+    padding: 20mm;
+}
+
+.minimal-clean .header-minimal {
+    margin-bottom: 24px;
+}
+
+.minimal-clean .header-minimal h1 {
+    font-size: 32pt;
+    font-weight: 300;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-bottom: 8px;
+}
+
+.minimal-clean .contact-minimal {
+    font-size: 9pt;
+    color: #666;
+    margin-bottom: 8px;
+}
+
+.minimal-clean .links-minimal {
+    display: flex;
+    gap: 16px;
+    font-size: 9pt;
+    font-weight: 500;
+}
+
+.minimal-clean .section-minimal {
+    margin-bottom: 20px;
+}
+
+.minimal-clean .section-minimal h2 {
+    font-size: 10pt;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 4px;
+    margin-bottom: 12px;
+}
+
+.minimal-clean .entry-minimal {
+    margin-bottom: 12px;
+}
+
+.minimal-clean .entry-row {
+    display: flex;
+    justify-content: space-between;
+}
+
+.minimal-clean .entry-row span {
+    color: #888;
+    font-size: 9pt;
+}
+
+.minimal-clean .entry-sub-minimal {
+    font-size: 9pt;
+    color: #666;
+    margin-bottom: 4px;
+}
+
+.minimal-clean .skills-minimal {
+    color: #555;
+}
+
+/* ========== EXECUTIVE LEADERSHIP ========== */
+.executive-leadership {
+    font-family: 'Georgia', serif;
+    padding: 0;
+}
+
+.executive-leadership .header-executive {
+    background: #f5f5f5;
+    padding: 24px;
+    border-bottom: 4px solid #000;
+}
+
+.executive-leadership .header-executive h1 {
+    font-size: 26pt;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.executive-leadership .contact-executive {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    font-size: 9pt;
+    font-weight: 600;
+}
+
+.executive-leadership .contact-executive a {
+    display: flex;
+    align-items: center;
+}
+
+.executive-leadership .content-executive {
+    padding: 24px;
+}
+
+.executive-leadership .section-executive {
+    margin-bottom: 20px;
+}
+
+.executive-leadership .section-executive h2 {
+    font-size: 11pt;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+    padding-bottom: 4px;
+    border-bottom: 1px solid #ddd;
+}
+
+.executive-leadership .summary-executive {
+    padding-left: 12px;
+    border-left: 3px solid #ccc;
+}
+
+.executive-leadership .entry-executive {
+    margin-bottom: 16px;
+}
+
+.executive-leadership .entry-header-exec {
+    display: flex;
+    justify-content: space-between;
+}
+
+.executive-leadership .entry-header-exec span {
+    font-weight: 600;
+    color: #666;
+}
+
+.executive-leadership .company-exec {
+    font-style: italic;
+    color: #666;
+    margin-bottom: 4px;
+}
+
+.executive-leadership .certs-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.executive-leadership .cert-exec {
+    background: #f5f5f5;
+    padding: 12px;
+    border: 1px solid #ddd;
+    font-size: 9pt;
+}
+
+.executive-leadership .cert-exec span {
+    display: block;
+    color: #666;
+    margin-top: 4px;
+}
+
+/* ========== TECHNICAL DEVELOPER ========== */
+.technical-developer {
+    font-family: 'Inter', 'Consolas', monospace;
+}
+
+.technical-developer .header-technical {
+    text-align: center;
+    padding-bottom: 16px;
+    border-bottom: 2px solid #000;
+    margin-bottom: 20px;
+}
+
+.technical-developer .header-technical h1 {
+    font-size: 28pt;
+    margin-bottom: 8px;
+}
+
+.technical-developer .contact-technical {
+    font-size: 10pt;
+    color: #666;
+    margin-bottom: 8px;
+}
+
+.technical-developer .links-technical {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.technical-developer .tech-link {
+    font-size: 9pt;
+    display: flex;
+    align-items: center;
+    background: #f5f5f5;
+    padding: 4px 12px;
+    border-radius: 4px;
+    border: 1px solid #666;
+    color: #000;
+}
+
+.technical-developer .section-technical {
+    margin-bottom: 20px;
+}
+
+.technical-developer .section-technical h2 {
+    font-size: 12pt;
+    font-weight: 700;
+    color: #000;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+    padding-bottom: 4px;
+    border-bottom: 2px solid #000;
+}
+
+.technical-developer .skills-technical {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.technical-developer .skill-code {
+    font-size: 9pt;
+    font-family: 'Consolas', monospace;
+    background: #f5f5f5;
+    padding: 4px 10px;
+    border-radius: 4px;
+    border: 1px solid #ddd;
+}
+
+.technical-developer .entry-technical {
+    margin-bottom: 16px;
+}
+
+.technical-developer .entry-header-tech {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+}
+
+.technical-developer .duration {
+    font-size: 9pt;
+    color: #666;
+}
+
+.technical-developer .company-tech {
+    font-size: 10pt;
+    font-weight: 500;
+    color: #0984e3;
+    margin-bottom: 4px;
+}
+
+.technical-developer .desc {
+    font-size: 10pt;
+}
+
+.technical-developer .project-technical {
+    background: #f9f9f9;
+    padding: 16px;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    border-left: 3px solid #0984e3;
+}
+
+.technical-developer .project-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 4px;
+}
+
+.technical-developer .project-link {
+    font-size: 9pt;
+    color: #0984e3;
+}
+
+.technical-developer .project-tech {
+    font-size: 9pt;
+    color: #666;
+    font-family: 'Consolas', monospace;
+    margin-bottom: 8px;
+}
+
+.technical-developer .certs-technical {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.technical-developer .cert-tech {
+    font-size: 10pt;
+}
+
+/* ========== TEMPLATE VARIANT INHERITANCE ========== */
+/* All variants within a category share the same base layout but can have subtle differences */
+
+/* Subtle differences for each Modern variant */
+.modern-sleek h1 {
+    font-weight: 300;
+    letter-spacing: 2px;
+}
+
+.modern-bold h1 {
+    font-weight: 900;
+    text-transform: uppercase;
+}
+
+.modern-dynamic .header-modern {
+    background: #333;
+    color: white;
+    padding: 20px;
+    margin: -15mm -15mm 20px -15mm;
+}
+
+.modern-dynamic .header-modern h1,
+.modern-dynamic .header-modern .contact-modern {
+    color: white;
+}
+
+.modern-fresh {
+    border-radius: 8px;
+    border: 1px solid #e0e0e0;
+}
+
+/* Creative variants - inherit from creative-artistic */
+.creative-designer h1 {
+    font-family: 'Georgia', serif;
+    font-style: italic;
+}
+
+.creative-colorful .header-creative {
+    border-left: 4px solid #333;
+    padding-left: 16px;
+}
+
+.creative-unique .name-creative {
+    text-align: center;
+}
+
+.creative-portfolio .header-creative {
+    border-bottom: 3px solid #333;
+    padding-bottom: 16px;
+}
+
+/* Minimal variants - inherit from minimal-clean */
+.minimal-simple h2 {
+    font-size: 11pt;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.minimal-elegant h1 {
+    font-family: 'Georgia', serif;
+    font-style: italic;
+}
+
+.minimal-zen {
+    padding: 25mm;
+}
+
+.minimal-zen h2 {
+    font-weight: 300;
+    text-transform: lowercase;
+    letter-spacing: 2px;
+}
+
+.minimal-whitespace h1 {
+    letter-spacing: 4px;
+}
+
+/* Executive variants - inherit from executive-leadership */
+.executive-senior .header-executive {
+    border-bottom: 3px double #333;
+}
+
+.executive-director h1 {
+    font-size: 28pt;
+}
+
+.executive-manager h2 {
+    background: #f5f5f5;
+    padding: 4px 8px;
+}
+
+.executive-expert .section-executive {
+    border-left: 3px solid #333;
+    padding-left: 12px;
+}
+
+/* Technical variants - inherit from technical-developer */
+.technical-engineer h2 {
+    font-family: 'Consolas', monospace;
+}
+
+.technical-itpro .header-technical {
+    background: #f8f8f8;
+    border: 1px solid #e0e0e0;
+    padding: 16px;
+    margin: -15mm -15mm 20px -15mm;
+}
+
+.technical-data h1 {
+    font-weight: 400;
+}
+
+.technical-devops .section-technical {
+    background: #f8f8f8;
+    padding: 12px;
+    margin-bottom: 16px;
+}
