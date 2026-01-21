@@ -1,14 +1,18 @@
 # 🎓 BackBenchers Resume Builder
 
-A modern, full-stack resume builder with 30+ professional templates, LinkedIn import, and multiple export options.
+A modern, full-stack resume builder with 30+ professional templates and multiple export options.
 
 ![Resume Builder](https://img.shields.io/badge/React-18-blue) ![Node.js](https://img.shields.io/badge/Node.js-18+-green) ![License](https://img.shields.io/badge/License-MIT-yellow)
 
 ## ✨ Features
 
 - **30+ Professional Templates** - Organized in 6 categories (Professional, Modern, Creative, Minimal, Executive, Technical)
+- **🤖 Power AI Tools**:
+  - **Skill Categorizer**: Instantly group skills by Type or Expertise.
+  - **ATS Scorer**: Detailed analysis with "Missing Keywords" detection.
+  - **Text Polisher**: Fix grammar and improve professional tone in one click.
+- **📱 Fully Mobile Responsive** - Edit your resume on any device with a touch-friendly interface.
 - **Live Preview** - See your changes instantly as you type
-- **LinkedIn Import (Beta)** - Auto-fill from your LinkedIn profile
 - **Multiple Export Options** - Download as PDF or DOCX with real text (ATS-friendly)
 - **Dark Theme UI** - Beautiful, modern interface
 - **Auto-Save** - Never lose your progress
@@ -76,8 +80,7 @@ back benchers resume builder/
 │   └── package.json
 │
 ├── server/                     # Node.js Backend (Express)
-│   ├── services/
-│   │   └── linkedinScraper.js # LinkedIn scraping
+
 │   ├── server.js              # Express server
 │   └── package.json
 │
@@ -101,15 +104,12 @@ back benchers resume builder/
 
 | Method | Endpoint | Description |
 |--------|----------|-------------|
-| GET | `/api/health` | Health check |
-| POST | `/api/scrape` | Scrape LinkedIn profile |
+| GET | `/api/health` | Health Check |
+| POST | `/api/ai/generate-summary` | Generate Resume Summary |
+| POST | `/api/ai/fix-text` | Fix Grammar & Tone |
+| POST | `/api/ai/ats-score` | Calculate ATS Score |
+| POST | `/api/ai/tailor-resume` | Tailor Resume to Job Description |
 
-**Scrape Request Body:**
-```json
-{
-  "url": "https://www.linkedin.com/in/username"
-}
-```
 
 ## 📤 Export Options
 
@@ -137,12 +137,32 @@ back benchers resume builder/
 ### Backend
 - Node.js
 - Express
-- Puppeteer (LinkedIn scraping)
+
 - CORS
 
 ### Export Libraries
 - `docx` - Word document generation
 - `file-saver` - File downloads
+
+## 🌍 Deployment
+
+### Unified Deployment (Vercel)
+
+The project is configured for **Serverless Single-Repo Deployment**. You can deploy both Frontend and Backend together on Vercel.
+
+1.  **Push to GitHub**: Upload this repository to your GitHub account.
+2.  **Import in Vercel**:
+    - Go to Vercel Dashboard → New Project.
+    - Import your repository.
+    - Vercel will automatically detect `Vite` for the frontend.
+3.  **Environment Variables**:
+    - Add `GROQ_API_KEY` : (Your Groq API Key)
+4.  **Deploy**: Click Deploy!
+    - Frontend will be hosted at `https://your-app.vercel.app`
+    - Backend API will be available at `https://your-app.vercel.app/api/...`
+
+*(Configured via `vercel.json` and root `package.json`)*
+
 
 ## 👨‍💻 Authors
 
