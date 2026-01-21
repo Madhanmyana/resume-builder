@@ -21,6 +21,26 @@ const renderIcon = (link) => {
     return <Icon size={12} style={{ marginRight: '4px', display: 'inline' }} />;
 };
 
+// Render description with proper bullet point formatting
+const renderDescription = (text) => {
+    if (!text) return null;
+
+    // Split by newlines or bullet points
+    const lines = text.split(/\n|(?=•)/g).filter(line => line.trim());
+
+    if (lines.length <= 1) {
+        return <p className="entry-desc">{text}</p>;
+    }
+
+    return (
+        <ul className="bullet-list">
+            {lines.map((line, i) => (
+                <li key={i}>{line.replace(/^[•\-]\s*/, '').trim()}</li>
+            ))}
+        </ul>
+    );
+};
+
 // Main renderer function
 export function renderTemplate(templateId, data) {
     const category = templateId.split('-')[0];
@@ -92,7 +112,13 @@ function renderProfessional(variant, data) {
                 {skills && (
                     <section className="section">
                         <h2 className="section-title-classic">Technical Skills</h2>
-                        <p>{skills}</p>
+                        <p className="skills-text">
+                            {skills.split(',').map((skill, i, arr) => (
+                                <span key={i} className="skill-nowrap">
+                                    {skill.trim()}{i < arr.length - 1 ? ', ' : ''}
+                                </span>
+                            ))}
+                        </p>
                     </section>
                 )}
 
@@ -106,7 +132,7 @@ function renderProfessional(variant, data) {
                                     <span>{exp.duration}</span>
                                 </div>
                                 <div className="entry-company"><em>{exp.company}</em></div>
-                                <p className="entry-desc">{exp.description}</p>
+                                {renderDescription(exp.description)}
                             </div>
                         ))}
                     </section>
@@ -118,7 +144,14 @@ function renderProfessional(variant, data) {
                         {projects.map((proj, i) => (
                             <div key={i} className="entry">
                                 <div className="entry-header">
-                                    <strong>{proj.title}</strong>
+                                    <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
+                                        <strong>{proj.title}</strong>
+                                        {proj.link && (
+                                            <a href={proj.link} target="_blank" rel="noopener noreferrer" style={{ display: 'flex', alignItems: 'center', gap: '4px', fontSize: '0.85rem', color: '#666', textDecoration: 'none' }}>
+                                                <LinkIcon size={12} /> Link
+                                            </a>
+                                        )}
+                                    </div>
                                     <span className="tech-badge">{proj.tech}</span>
                                 </div>
                                 <p className="entry-desc">{proj.description}</p>
@@ -133,6 +166,11 @@ function renderProfessional(variant, data) {
                         {certificates.map((cert, i) => (
                             <div key={i} className="cert-line">
                                 <strong>{cert.name}</strong> - {cert.issuer}
+                                {cert.link && (
+                                    <span className="cert-link">
+                                        {' '}| <a href={cert.link} target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
+                                    </span>
+                                )}
                             </div>
                         ))}
                     </section>
@@ -143,7 +181,8 @@ function renderProfessional(variant, data) {
                         <h2 className="section-title-classic">Additional</h2>
                         {customSections.map((sec, i) => (
                             <div key={i} className="entry">
-                                <strong>{sec.title}:</strong> {sec.description}
+                                <h3>{sec.title}</h3>
+                                <p>{sec.description}</p>
                             </div>
                         ))}
                     </section>
@@ -197,6 +236,11 @@ function renderProfessional(variant, data) {
                                     <div key={i} className="cert-item">
                                         <strong>{cert.name}</strong>
                                         <span>{cert.issuer}</span>
+                                        {cert.link && (
+                                            <a href={cert.link} target="_blank" rel="noopener noreferrer" style={{ fontSize: '0.85em', color: 'var(--primary)', marginLeft: '5px' }}>
+                                                View Certificate
+                                            </a>
+                                        )}
                                     </div>
                                 ))}
                             </section>
@@ -241,7 +285,14 @@ function renderProfessional(variant, data) {
                                 {projects.map((proj, i) => (
                                     <div key={i} className="entry">
                                         <div className="entry-header">
-                                            <strong>{proj.title}</strong>
+                                            <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
+                                                <strong>{proj.title}</strong>
+                                                {proj.link && (
+                                                    <a href={proj.link} target="_blank" rel="noopener noreferrer" style={{ fontSize: '0.85em', color: 'var(--primary)', marginLeft: '4px' }}>
+                                                        <LinkIcon size={12} style={{ display: 'inline', marginRight: '2px' }} />
+                                                    </a>
+                                                )}
+                                            </div>
                                             <span>{proj.tech}</span>
                                         </div>
                                         <p>{proj.description}</p>
@@ -304,7 +355,17 @@ function renderProfessional(variant, data) {
                     <h2>Projects</h2>
                     {projects.map((proj, i) => (
                         <div key={i} className="entry">
-                            <div className="entry-header"><strong>{proj.title}</strong><span>{proj.tech}</span></div>
+                            <div className="entry-header">
+                                <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
+                                    <strong>{proj.title}</strong>
+                                    {proj.link && (
+                                        <a href={proj.link} target="_blank" rel="noopener noreferrer" style={{ display: 'flex', alignItems: 'center', gap: '4px', fontSize: '0.85rem', color: '#666', textDecoration: 'none' }}>
+                                            <LinkIcon size={12} /> Link
+                                        </a>
+                                    )}
+                                </div>
+                                <span>{proj.tech}</span>
+                            </div>
                             <p>{proj.description}</p>
                         </div>
                     ))}

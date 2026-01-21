@@ -30,6 +30,9 @@
 .template p {
     margin: 0 0 8px 0;
     color: #333;
+    white-space: normal;
+    word-break: keep-all;
+    overflow-wrap: anywhere;
 }
 
 .template a {
@@ -138,6 +141,29 @@
 .professional-classic .cert-line {
     font-size: 10pt;
     margin-bottom: 4px;
+}
+
+/* Bullet list for experience descriptions */
+.bullet-list {
+    margin: 4px 0 0 0;
+    padding-left: 16px;
+    font-size: 10pt;
+    color: #333;
+}
+
+.bullet-list li {
+    margin-bottom: 3px;
+    line-height: 1.4;
+}
+
+/* Skills text with nowrap spans */
+.skills-text {
+    line-height: 1.6;
+}
+
+.skill-nowrap {
+    white-space: nowrap;
+    display: inline;
 }
 
 /* ========== PROFESSIONAL CORPORATE ========== */
